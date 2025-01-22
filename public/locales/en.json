@@ -9,5 +9,11 @@
     "location": {
         "title": "Básilica de San Ildefonso",
         "city": "Jaén"
+    },
+    "nav": {
+        "home": "Home",
+        "details": "Details",
+        "location": "Location",
+        "contact": "Contact"
     }
 }
