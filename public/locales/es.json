@@ -1,0 +1,13 @@
+{
+    "title": "Mariló & Javier",
+    "description": "Un placer invitaros a celebrar nuestra boda.",
+    "datetime": {
+        "date": "12 de Julio de 2025",
+        "time": "19:00",
+        "text_1": "Ceremonía a las<br> 19:00 horas."
+    },
+    "location": {
+        "title": "Básilica de San Ildefonso",
+        "city": "Jaén"
+    }
+}

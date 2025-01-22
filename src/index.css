@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Aniyah';
+    src: url('/src/assets/fonts/Aniyah.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Forum';
+    src: url('/src/assets/fonts/Forum-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background: url('/src/assets/olivo1.jpg') top left no-repeat,
+                url('/src/assets/olivo2.jpg') bottom right no-repeat;
+}
+
+@media (min-width: 993px) {
+    body {
+        background-size: 25%;
+    }
+}
+
+@media (max-width: 992px) {
+    body {
+        background-size: 35%;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        background-size: 50%;
+    }
+}
+
+.text-olive {
+    color: #9eae83;
+}
+
+.bg-olive {
+    background-color: #9eae83;
+}
