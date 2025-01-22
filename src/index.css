@@ -25,17 +25,35 @@ body {
     body {
         background-size: 25%;
     }
+
+    .min-h-screen-personalized {
+        min-height: 100vh;
+    }
 }
 
 @media (max-width: 992px) {
     body {
         background-size: 35%;
     }
+
+    .min-h-screen-personalized {
+        min-height: 100vh;
+    }
+}
+
+@media (max-width: 768px) {
+    .min-h-screen-personalized {
+        min-height: calc(100vh - 11.7rem);
+    }
 }
 
 @media (max-width: 576px) {
     body {
         background-size: 50%;
+    }
+
+    .min-h-screen-personalized {
+        min-height: calc(100vh - 11.7rem);
     }
 }
 
@@ -45,4 +63,23 @@ body {
 
 .bg-olive {
     background-color: #9eae83;
+}
+
+.menu-item {
+    font-size: 1.5rem;
+    color: white;
+    margin: 1rem 0;
+    opacity: 0;
+    animation: fadeIn 0.5s forwards;
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+.fade-enter-active, .fade-leave-active {
+    transition: opacity 0.5s;
+}
+.fade-enter, .fade-leave-to /* .fade-leave-active in <2.1.8 */ {
+    opacity: 0;
 }
