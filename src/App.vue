@@ -20,9 +20,9 @@
             </div>
             <h1 class="text-2xl font-bold text-center md:text-5xl text-olive font-aniyah">{{ content.title }}</h1>
             <p class="mt-12 text-xl text-center uppercase md:text-2xl font-forum">{{ content.description }}</p>
-            <div class="grid items-center grid-cols-3 mt-12 text-xl text-center uppercase align-middle divide-x max-w-96 md:text-2xl font-forum">
-                <p v-html="content.location.title"></p>
-                <p v-html="content.datetime.date"></p>
+            <div class="grid items-center max-w-lg grid-cols-3 mt-12 text-xl text-center uppercase align-middle md:text-2xl font-forum">
+                <p class="pr-8 border-r-2" v-html="content.location.title"></p>
+                <p class="px-8 border-r-2" v-html="content.datetime.date"></p>
                 <p v-html="content.location.city"></p>
             </div>
             <p class="mt-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.datetime.text_1"></p>
