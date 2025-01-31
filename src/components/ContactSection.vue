@@ -23,6 +23,7 @@
                 @submit="handleSubmit"
             >
                 <input type="hidden" name="form-name" value="confirmaciones" />
+                <input type="hidden" name="bot-field" />
                 <div class="flex flex-col mb-4">
                     <label for="name" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
                     <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
@@ -80,7 +81,7 @@ export default {
             const formData = new FormData(event.target);
 
             try {
-                const response = await fetch("/", {
+                const response = await fetch(window.location.pathname, {
                     method: "POST",
                     headers: { "Content-Type": "application/x-www-form-urlencoded" },
                     body: new URLSearchParams(formData).toString(),
