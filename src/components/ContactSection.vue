@@ -14,12 +14,13 @@
         </div>
         <transition name="fade">
             <form
-                v-if="showForm"
+                v-show="showForm"
                 name="confirmaciones"
                 method="POST"
                 class="w-full max-w-lg mt-12 uppercase font-forum"
                 data-netlify="true"
                 data-netlify-honeypot="bot-field"
+                @submit="handleSubmit"
             >
                 <input type="hidden" name="form-name" value="confirmaciones" />
                 <div class="flex flex-col mb-4">
@@ -73,9 +74,28 @@ export default {
         };
     },
     methods: {
-        handleSubmit() {
-            this.showForm = false;
-        }
+        async handleSubmit(event) {
+            event.preventDefault();
+
+            const formData = new FormData(event.target);
+
+            try {
+                const response = await fetch("/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                    body: new URLSearchParams(formData).toString(),
+                });
+
+                if (response.ok) {
+                    this.showForm = false; // Oculta el formulario después del envío
+                } else {
+                    alert("Hubo un error al enviar el formulario. Por favor, inténtalo de nuevo.");
+                }
+            } catch (error) {
+                console.error(error);
+                alert("Hubo un error al enviar el formulario. Por favor, inténtalo de nuevo.");
+            }
+        },
     }
 };
 </script>
