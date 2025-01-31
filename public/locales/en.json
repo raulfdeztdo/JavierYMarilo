@@ -15,5 +15,49 @@
         "details": "Details",
         "location": "Location",
         "contact": "Contact"
+    },
+    "details": {
+        "title": "Details",
+        "description": "",
+        "hotel1": {
+            "name": "Condestable Hotel",
+            "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
+            "webUrl": "https://www.hotelcondestableiranzo.com/"
+        },
+        "hotel2": {
+            "name": "Xauen Hotel",
+            "mapUrl": "https://maps.app.goo.gl/sUVb5WiCUSAaack57",
+            "webUrl": "https://www.hotelxauenjaen.com/"
+        },
+        "apartment": {
+            "name": "Velalma Tourist Apartments",
+            "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
+            "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
+        },
+        "giftText": "Your presence is the best gift on such a special day. But if you want to collaborate in the new stage we are starting together.",
+        "bankDetails": "We leave you our account number: </br>ES73 1583 0001 1190 8523 0178 </br>Swift: REVOESM2"
+    },
+    "locationSection": {
+        "title": "Location",
+        "description": "",
+        "busInfo": "Here we could put information about the buses that will go from the mass to Cerropuerta and the arrival home.",
+        "church": "San Ildefonso Church",
+        "celebration": "Cerropuerta Celebration"
+    },
+    "contact": {
+        "title": "Contact",
+        "description": "If you need to contact us, you can do so via WhatsApp. Additionally, we ask you to complete the following survey to confirm your attendance and if you will need bus transportation.",
+        "whatsapp1": "Javier WhatsApp: +34 617 51 83 11",
+        "whatsapp2": "Marilo WhatsApp: +34 671 84 34 25",
+        "form": {
+            "name": "Name and surname",
+            "attendance": "Will you attend the wedding?",
+            "yes": "Yes",
+            "no": "No",
+            "bus": "Will you need a bus for the trip between the church and the banquet?",
+            "bus_return": "Will you need a bus for the return trip from the banquet?",
+            "send": "Send",
+            "thanks": "Thank you for your response!"
+        }
     }
 }

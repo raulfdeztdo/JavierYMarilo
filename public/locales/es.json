@@ -15,5 +15,49 @@
         "details": "Detalles",
         "location": "Localización",
         "contact": "Contacto"
+    },
+    "details": {
+        "title": "Detalles",
+        "description": "",
+        "hotel1": {
+            "name": "Hotel Condestable",
+            "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
+            "webUrl": "https://www.hotelcondestableiranzo.com/"
+        },
+        "hotel2": {
+            "name": "Hotel Xauen",
+            "mapUrl": "https://maps.app.goo.gl/sUVb5WiCUSAaack57",
+            "webUrl": "https://www.hotelxauenjaen.com/"
+        },
+        "apartment": {
+            "name": "Velalma Apartamentos Turísticos",
+            "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
+            "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
+        },
+        "giftText": "Vuestra presencia es el mejor de los regalos en un día tan especial. Pero si queréis colaborar en la nueva etapa que comenzamos juntos.",
+        "bankDetails": "Os dejamos nuestro número de cuenta: </br>ES73 1583 0001 1190 8523 0178 </br>Swift: REVOESM2"
+    },
+    "locationSection": {
+        "title": "Localización",
+        "description": "",
+        "busInfo": "Aquí podríamos poner información de los autobuses que irán de la misa a Cerropuerta y la llegada a casa.",
+        "church": "Iglesia San Ildefonso",
+        "celebration": "Celebración en Cerropuerta"
+    },
+    "contact": {
+        "title": "Contacto",
+        "description": "Si necesita ponerse en contacto con nosotros, puede hacerlo a través de WhatsApp. Además, le pedimos que complete la siguiente encuesta para confirmar su asistencia y si necesitará transporte en autobús.",
+        "whatsapp1": "Javier WhatsApp: +34 617 51 83 11",
+        "whatsapp2": "Marilo WhatsApp: +34 671 84 34 25",
+        "form": {
+            "name": "Nombre y apellidos",
+            "attendance": "¿Asistirá a la boda?",
+            "yes": "Sí",
+            "no": "No",
+            "bus": "¿Necesitará autobús para el trayecto entre la iglesia y el banquete?",
+            "bus_return": "¿Necesitará autobús para la vuelta del banquete?",
+            "send": "Enviar",
+            "thanks": "¡Gracias por su respuesta!"
+        }
     }
 }
