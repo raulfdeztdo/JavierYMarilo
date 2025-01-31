@@ -28,13 +28,56 @@
         </div>
         <transition name="fade" mode="out-in">
             <div>
-                <!-- Cargar todos los componentes inicialmente con v-show -->
                 <HomeSection v-show="activeSection === 'home'" :content="content" />
                 <DetailsSection v-show="activeSection === 'details'" :content="content" />
                 <LocationSection v-show="activeSection === 'location'" :content="content" />
                 <ContactSection v-show="activeSection === 'contact'" :content="content" />
             </div>
         </transition>
+
+        <!-- Formulario oculto inicialmente -->
+        <form
+            v-show="activeSection === 'contact'"
+            name="confirmaciones"
+            method="POST"
+            class="w-full max-w-lg mt-12 uppercase font-forum"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+            @submit="handleSubmit"
+        >
+            <input type="hidden" name="form-name" value="confirmaciones" />
+            <input type="hidden" name="bot-field" />
+            <div class="flex flex-col mb-4">
+                <label for="name" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
+                <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
+            </div>
+            <div class="flex flex-col mb-4">
+                <label for="attendance" class="mb-2 text-lg font-bold">{{ content.contact.form.attendance }}</label>
+                <div class="flex items-center">
+                    <input type="radio" id="yes" name="attendance" value="yes" v-model="attendance" class="mr-2" required />
+                    <label for="yes" class="mr-4">{{ content.contact.form.yes }}</label>
+                    <input type="radio" id="no" name="attendance" value="no" v-model="attendance" class="mr-2" required />
+                    <label for="no">{{ content.contact.form.no }}</label>
+                </div>
+            </div>
+            <div v-if="attendance === 'yes'" class="flex flex-col mb-4">
+                <label for="bus" class="mb-2 text-lg font-bold">{{ content.contact.form.bus }}</label>
+                <select id="bus" name="bus" class="px-4 py-2 border rounded" required>
+                    <option value="yes">{{ content.contact.form.yes }}</option>
+                    <option value="no">{{ content.contact.form.no }}</option>
+                </select>
+            </div>
+            <div v-if="attendance === 'yes'" class="flex flex-col mb-4">
+                <label for="bus_return" class="mb-2 text-lg font-bold">{{ content.contact.form.bus_return }}</label>
+                <select id="bus_return" name="bus_return" class="px-4 py-2 border rounded" required>
+                    <option value="yes">{{ content.contact.form.yes }}</option>
+                    <option value="no">{{ content.contact.form.no }}</option>
+                </select>
+            </div>
+            <div class="flex flex-col mb-4">
+                <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.contact.form.send }}</button>
+            </div>
+        </form>
     </div>
 </template>
 
@@ -71,6 +114,7 @@ export default {
         const isMenuOpen = ref(false);
         const menuItems = ref(["home", "details", "location", "contact"]);
         const activeSection = ref("home");
+        const attendance = ref("");
 
         const setLanguage = (lang) => {
             language.value = lang;
@@ -85,13 +129,36 @@ export default {
             isMenuOpen.value = false; // Cerrar el menú en móvil después de seleccionar una sección
         };
 
+        const handleSubmit = async (event) => {
+            event.preventDefault();
+
+            const formData = new FormData(event.target);
+
+            try {
+                const response = await fetch("/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                    body: new URLSearchParams(formData).toString(),
+                });
+
+                if (response.ok) {
+                    alert("Formulario enviado correctamente.");
+                } else {
+                    alert("Hubo un error al enviar el formulario. Por favor, inténtalo de nuevo.");
+                }
+            } catch (error) {
+                console.error(error);
+                alert("Hubo un error al enviar el formulario. Por favor, inténtalo de nuevo.");
+            }
+        };
+
         watch(language, async (newLang) => {
             const response = await fetch(`/locales/${newLang}.json`);
             content.value = await response.json();
             menuItems.value = Object.keys(content.value.nav);
         }, { immediate: true });
 
-        return { language, content, setLanguage, isMenuOpen, toggleMenu, menuItems, activeSection, setActiveSection };
+        return { language, content, setLanguage, isMenuOpen, toggleMenu, menuItems, activeSection, setActiveSection, attendance, handleSubmit };
     },
 };
 </script>
