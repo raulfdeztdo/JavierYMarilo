@@ -18,12 +18,9 @@
                 name="confirmaciones"
                 method="POST"
                 class="w-full max-w-lg mt-12 uppercase font-forum"
-                data-netlify="true"
-                data-netlify-honeypot="bot-field"
                 @submit="handleSubmit"
+                netlify
             >
-                <input type="hidden" name="form-name" value="confirmaciones" />
-                <input type="hidden" name="bot-field" />
                 <div class="flex flex-col mb-4">
                     <label for="name" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
                     <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
