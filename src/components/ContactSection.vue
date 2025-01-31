@@ -13,8 +13,15 @@
             </p>
         </div>
         <transition name="fade">
-            <form v-if="showForm" action="/" name="contact" method="POST" class="w-full max-w-lg mt-12 uppercase font-forum" netlify>
-                <input type="hidden" name="form-name" value="contact" />
+            <form
+                v-if="showForm"
+                name="confirmaciones"
+                method="POST"
+                class="w-full max-w-lg mt-12 uppercase font-forum"
+                data-netlify="true"
+                data-netlify-honeypot="bot-field"
+            >
+                <input type="hidden" name="form-name" value="confirmaciones" />
                 <div class="flex flex-col mb-4">
                     <label for="name" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
                     <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
