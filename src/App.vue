@@ -1,4 +1,3 @@
-<!-- filepath: /Users/raulfdez/Desktop/JavierYMarilo/src/App.vue -->
 <template>
     <div class="min-h-screen-personalized">
         <div class="justify-center hidden p-4 uppercase divide-x md:flex font-forum">
@@ -28,17 +27,27 @@
             <LanguageSwitcher class="absolute bottom-0" :currentLanguage="language" @change-language="setLanguage" />
         </div>
         <transition name="fade" mode="out-in">
-            <component :is="activeComponent" :key="activeSection" :content="content" />
+            <div>
+                <!-- Cargar todos los componentes inicialmente con v-show -->
+                <HomeSection v-show="activeSection === 'home'" :content="content" />
+                <DetailsSection v-show="activeSection === 'details'" :content="content" />
+                <LocationSection v-show="activeSection === 'location'" :content="content" />
+                <ContactSection v-show="activeSection === 'contact'" :content="content" />
+            </div>
         </transition>
     </div>
 </template>
 
 <script>
-import { ref, watch, computed, defineAsyncComponent } from "vue";
+import { ref, watch, computed } from "vue";
 import LanguageSwitcher from "./components/LanguageSwitcher.vue";
+import HomeSection from "./components/HomeSection.vue";
+import DetailsSection from "./components/DetailsSection.vue";
+import LocationSection from "./components/LocationSection.vue";
+import ContactSection from "./components/ContactSection.vue";
 
 export default {
-    components: { LanguageSwitcher },
+    components: { LanguageSwitcher, HomeSection, DetailsSection, LocationSection, ContactSection },
     setup() {
         const language = ref("es");
         const content = ref({
@@ -76,28 +85,13 @@ export default {
             isMenuOpen.value = false; // Cerrar el menú en móvil después de seleccionar una sección
         };
 
-        const activeComponent = computed(() => {
-            switch (activeSection.value) {
-                case "home":
-                    return defineAsyncComponent(() => import("./components/HomeSection.vue"));
-                case "details":
-                    return defineAsyncComponent(() => import("./components/DetailsSection.vue"));
-                case "location":
-                    return defineAsyncComponent(() => import("./components/LocationSection.vue"));
-                case "contact":
-                    return defineAsyncComponent(() => import("./components/ContactSection.vue"));
-                default:
-                    return defineAsyncComponent(() => import("./components/HomeSection.vue"));
-            }
-        });
-
         watch(language, async (newLang) => {
             const response = await fetch(`/locales/${newLang}.json`);
             content.value = await response.json();
             menuItems.value = Object.keys(content.value.nav);
         }, { immediate: true });
 
-        return { language, content, setLanguage, isMenuOpen, toggleMenu, menuItems, activeSection, setActiveSection, activeComponent };
+        return { language, content, setLanguage, isMenuOpen, toggleMenu, menuItems, activeSection, setActiveSection };
     },
 };
 </script>
