@@ -13,7 +13,7 @@
             </p>
         </div>
         <transition name="fade">
-            <form v-if="showForm" @submit.prevent="handleSubmit" name="contact" method="POST" data-netlify="true" class="w-full max-w-lg mt-12 uppercase font-forum">
+            <form v-if="showForm" name="contact" method="POST" data-netlify="true" class="w-full max-w-lg mt-12 uppercase font-forum">
                 <input type="hidden" name="form-name" value="contact" />
                 <div class="flex flex-col mb-4">
                     <label for="name" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
