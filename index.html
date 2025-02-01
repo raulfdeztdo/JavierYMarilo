@@ -29,8 +29,21 @@
             method="post"
             netlify
             netlify-honeypot="bot-field"
+            style="visibility: hidden;"
         >
             <input type="hidden" name="form-name" value="confirmaciones" />
+            <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
+                <input type="radio" id="yes" name="attendance" value="yes" v-model="attendance" class="mr-2" required />
+                <input type="radio" id="no" name="attendance" value="no" v-model="attendance" class="mr-2" required />
+            <select id="bus" name="bus" class="px-4 py-2 border rounded" required>
+                <option value="yes">{{ content.contact.form.yes }}</option>
+                <option value="no">{{ content.contact.form.no }}</option>
+            </select>
+            <select id="bus_return" name="bus_return" class="px-4 py-2 border rounded" required>
+                <option value="yes">{{ content.contact.form.yes }}</option>
+                <option value="no">{{ content.contact.form.no }}</option>
+            </select>
+            <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.contact.form.send }}</button>
         </form>
     </body>
 </html>
