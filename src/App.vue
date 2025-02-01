@@ -31,15 +31,6 @@
             <component :is="activeComponent" :key="activeSection" :content="content" />
         </transition>
     </div>
-    <form
-        name="confirmaciones"
-        method="post"
-        netlify
-        netlify-honeypot="bot-field"
-        style="visibility: hidden;"
-    >
-    <input type="hidden" name="form-name" value="confirmaciones" />
-    </form>
 </template>
 
 <script>
