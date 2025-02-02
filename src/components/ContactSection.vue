@@ -15,39 +15,39 @@
         <transition name="fade">
             <form
                 v-show="showForm"
-                name="confirmaciones"
+                name="Confirmaciones"
                 method="POST"
                 class="w-full max-w-lg mt-12 uppercase font-forum"
                 @submit="handleSubmit"
                 netlify
                 netlify-honeypot="bot-field"
             >
-                <input type="hidden" name="form-name" value="confirmaciones" />
+                <input type="hidden" name="form-name" value="Confirmaciones" />
                 <div class="flex flex-col mb-4">
-                    <label for="name" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
-                    <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
+                    <label for="Nombre" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
+                    <input type="text" id="Nombre" name="Nombre" class="px-4 py-2 border rounded" required />
                 </div>
                 <div class="flex flex-col mb-4">
-                    <label for="attendance" class="mb-2 text-lg font-bold">{{ content.contact.form.attendance }}</label>
+                    <label for="Asistencia" class="mb-2 text-lg font-bold">{{ content.contact.form.attendance }}</label>
                     <div class="flex items-center">
-                        <input type="radio" id="yes" name="attendance" value="yes" v-model="attendance" class="mr-2" required />
-                        <label for="yes" class="mr-4">{{ content.contact.form.yes }}</label>
-                        <input type="radio" id="no" name="attendance" value="no" v-model="attendance" class="mr-2" required />
-                        <label for="no">{{ content.contact.form.no }}</label>
+                        <input type="radio" id="Si" name="Asistencia" value="Si" v-model="attendance" class="mr-2" required />
+                        <label for="Si" class="mr-4">{{ content.contact.form.yes }}</label>
+                        <input type="radio" id="No" name="Asistencia" value="No" v-model="attendance" class="mr-2" required />
+                        <label for="No">{{ content.contact.form.no }}</label>
                     </div>
                 </div>
-                <div v-if="attendance === 'yes'" class="flex flex-col mb-4">
-                    <label for="bus" class="mb-2 text-lg font-bold">{{ content.contact.form.bus }}</label>
-                    <select id="bus" name="bus" class="px-4 py-2 border rounded" required>
-                        <option value="yes">{{ content.contact.form.yes }}</option>
-                        <option value="no">{{ content.contact.form.no }}</option>
+                <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
+                    <label for="BusIda" class="mb-2 text-lg font-bold">{{ content.contact.form.bus }}</label>
+                    <select id="BusIda" name="BusIda" class="px-4 py-2 border rounded" required>
+                        <option value="Si">{{ content.contact.form.yes }}</option>
+                        <option value="No">{{ content.contact.form.no }}</option>
                     </select>
                 </div>
-                <div v-if="attendance === 'yes'" class="flex flex-col mb-4">
-                    <label for="bus_return" class="mb-2 text-lg font-bold">{{ content.contact.form.bus_return }}</label>
-                    <select id="bus_return" name="bus_return" class="px-4 py-2 border rounded" required>
-                        <option value="yes">{{ content.contact.form.yes }}</option>
-                        <option value="no">{{ content.contact.form.no }}</option>
+                <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
+                    <label for="BusVuelta" class="mb-2 text-lg font-bold">{{ content.contact.form.bus_return }}</label>
+                    <select id="BusVuelta" name="BusVuelta" class="px-4 py-2 border rounded" required>
+                        <option value="Si">{{ content.contact.form.yes }}</option>
+                        <option value="No">{{ content.contact.form.no }}</option>
                     </select>
                 </div>
                 <div class="flex flex-col mb-4">

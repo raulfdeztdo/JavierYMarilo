@@ -25,23 +25,23 @@
     <body>
         <div id="app"></div>
         <form
-            name="confirmaciones"
+            name="Confirmaciones"
             method="post"
             netlify
             netlify-honeypot="bot-field"
             style="visibility: hidden;"
         >
-            <input type="hidden" name="form-name" value="confirmaciones" />
-            <input type="text" id="name" name="name" class="px-4 py-2 border rounded" required />
-                <input type="radio" id="yes" name="attendance" value="yes" v-model="attendance" class="mr-2" required />
-                <input type="radio" id="no" name="attendance" value="no" v-model="attendance" class="mr-2" required />
-            <select id="bus" name="bus" class="px-4 py-2 border rounded" required>
-                <option value="yes">{{ content.contact.form.yes }}</option>
-                <option value="no">{{ content.contact.form.no }}</option>
+            <input type="hidden" name="form-name" value="Confirmaciones" />
+            <input type="text" id="Nombre" name="Nombre" class="px-4 py-2 border rounded" required />
+                <input type="radio" id="Si" name="Asistencia" value="Si" v-model="Asistencia" class="mr-2" required />
+                <input type="radio" id="No" name="Asistencia" value="No" v-model="Asistencia" class="mr-2" required />
+            <select id="BusIda" name="BusIda" class="px-4 py-2 border rounded" required>
+                <option value="Si">{{ content.contact.form.yes }}</option>
+                <option value="No">{{ content.contact.form.no }}</option>
             </select>
-            <select id="bus_return" name="bus_return" class="px-4 py-2 border rounded" required>
-                <option value="yes">{{ content.contact.form.yes }}</option>
-                <option value="no">{{ content.contact.form.no }}</option>
+            <select id="BusVuelta" name="BusVuelta" class="px-4 py-2 border rounded" required>
+                <option value="Si">{{ content.contact.form.yes }}</option>
+                <option value="No">{{ content.contact.form.no }}</option>
             </select>
             <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.contact.form.send }}</button>
         </form>
