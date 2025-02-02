@@ -46,9 +46,12 @@
     },
     "contact": {
         "title": "Contact",
-        "description": "If you need to contact us, you can do so via WhatsApp. Additionally, we ask you to complete the following survey to confirm your attendance and if you will need bus transportation.",
-        "whatsapp1": "Javier WhatsApp: +34 617 51 83 11",
-        "whatsapp2": "Marilo WhatsApp: +34 671 84 34 25",
+        "description": "If you need to contact us, you can do so via WhatsApp.",
+        "description2": "Additionally, we ask you to complete the following survey to confirm your attendance and if you will need bus transportation.",
+        "whatsapp1": "Javier",
+        "tlfn1": "34617518311",
+        "whatsapp2": "Mariló",
+        "tlfn2": "34671843425",
         "form": {
             "name": "Name and surname",
             "attendance": "Will you attend the wedding?",

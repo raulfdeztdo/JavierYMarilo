@@ -46,9 +46,12 @@
     },
     "contact": {
         "title": "Contacto",
-        "description": "Si necesita ponerse en contacto con nosotros, puede hacerlo a través de WhatsApp. Además, le pedimos que complete la siguiente encuesta para confirmar su asistencia y si necesitará transporte en autobús.",
-        "whatsapp1": "Javier WhatsApp: +34 617 51 83 11",
-        "whatsapp2": "Marilo WhatsApp: +34 671 84 34 25",
+        "description": "Si necesita ponerse en contacto con nosotros, puede hacerlo a través de WhatsApp.",
+        "description2": "Además, le pedimos que complete la siguiente encuesta para confirmar su asistencia y si necesitará transporte en autobús.",
+        "whatsapp1": "Javier",
+        "tlfn1": "34617518311",
+        "whatsapp2": "Mariló",
+        "tlfn2": "34671843425",
         "form": {
             "name": "Nombre y apellidos",
             "attendance": "¿Asistirá a la boda?",

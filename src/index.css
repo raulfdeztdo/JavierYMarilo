@@ -27,7 +27,7 @@ body {
     }
 
     .min-h-screen-personalized {
-        min-height: 100vh;
+        min-height: calc(100vh - 2rem);
     }
 }
 
@@ -37,13 +37,13 @@ body {
     }
 
     .min-h-screen-personalized {
-        min-height: 100vh;
+        min-height: calc(100vh - 2rem);
     }
 }
 
 @media (max-width: 768px) {
     .min-h-screen-personalized {
-        min-height: calc(100vh - 11.7rem);
+        min-height: calc(100vh - 15rem);
     }
 }
 
@@ -53,7 +53,7 @@ body {
     }
 
     .min-h-screen-personalized {
-        min-height: calc(100vh - 11.7rem);
+        min-height: max-content;
     }
 }
 

@@ -2,16 +2,21 @@
     <div class="flex flex-col items-center justify-center p-6 mx-auto mt-40 md:mt-24">
         <h1 class="text-xl font-bold text-center md:text-3xl text-olive font-aniyah" v-html="content.contact.title"></h1>
         <p class="max-w-3xl mt-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.contact.description"></p>
-        <div class="grid items-center max-w-lg grid-cols-1 mt-12 text-xl text-center uppercase align-middle md:text-2xl font-forum">
-            <p>
-                <i class="pr-2 text-black fab fa-whatsapp"></i>
-                <span v-html="content.contact.whatsapp1"></span>
-            </p>
-            <p>
-                <i class="pr-2 text-black fab fa-whatsapp"></i>
-                <span v-html="content.contact.whatsapp2"></span>
-            </p>
+        <div class="grid items-center max-w-lg grid-cols-1 mt-12 text-xl text-center uppercase align-middle gap-y-3 md:text-2xl font-forum">
+            <a :href="'https://wa.me/' + content.contact.tlfn1" target="_blank">
+                <p>
+                    <i class="pr-2 text-black fab fa-whatsapp"></i>
+                    <span v-html="content.contact.whatsapp1"></span>
+                </p>
+            </a>
+            <a :href="'https://wa.me/' + content.contact.tlfn2" target="_blank">
+                <p>
+                    <i class="pr-2 text-black fab fa-whatsapp"></i>
+                    <span v-html="content.contact.whatsapp2"></span>
+                </p>
+            </a>
         </div>
+        <p class="max-w-3xl mt-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.contact.description2"></p>
         <transition name="fade">
             <form
                 v-show="showForm"
