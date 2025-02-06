@@ -5,7 +5,6 @@
             <a class="px-3 py-2 cursor-pointer" @click="setActiveSection('home')">{{ content.nav.home }}</a>
             <a class="px-3 py-2 cursor-pointer" @click="setActiveSection('details')">{{ content.nav.details }}</a>
             <a class="px-3 py-2 cursor-pointer" @click="setActiveSection('location')">{{ content.nav.location }}</a>
-            <a class="px-3 py-2 cursor-pointer" @click="setActiveSection('contact')">{{ content.nav.contact }}</a>
         </div>
         <div class="absolute top-0 right-0 flex items-center p-4 space-x-4">
             <LanguageSwitcher class="hidden md:flex" :currentLanguage="language" @change-language="setLanguage" />
@@ -84,8 +83,6 @@ export default {
                     return defineAsyncComponent(() => import("./components/DetailsSection.vue"));
                 case "location":
                     return defineAsyncComponent(() => import("./components/LocationSection.vue"));
-                case "contact":
-                    return defineAsyncComponent(() => import("./components/ContactSection.vue"));
                 default:
                     return defineAsyncComponent(() => import("./components/HomeSection.vue"));
             }

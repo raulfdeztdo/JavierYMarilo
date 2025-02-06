@@ -41,8 +41,22 @@
         "title": "Location",
         "description": "",
         "busInfo": "Here we could put information about the buses that will go from the mass to Cerropuerta and the arrival home.",
-        "church": "San Ildefonso Church",
-        "celebration": "Cerropuerta Celebration"
+        "church": {
+            "name": "San Ildefonso Church",
+            "mapUrl": "https://maps.app.goo.gl/TBuVtBqf2C64zWh7A",
+            "address": "Pl. San Ildefonso, s/n, 23001 Jaén",
+            "photos": [
+                "/src/assets/location/iglesia1.png"
+            ]
+        },
+        "celebration": {
+            "name": "Cerropuerta",
+            "mapUrl": "https://maps.app.goo.gl/QgyppK6dubPi6ZTK8",
+            "address": "Carretera de la Guardia, km 4,8, Cañada Real La Guardia-Los Villares, 23170 Jaén",
+            "photos": [
+                "/src/assets/location/cerropuerta1.png"
+            ]
+        }
     },
     "contact": {
         "title": "Contact",
