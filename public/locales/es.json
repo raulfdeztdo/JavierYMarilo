@@ -1,6 +1,6 @@
 {
     "title": "Mariló & Javier",
-    "description": "Un placer invitaros a celebrar nuestra boda.",
+    "description": "Nos alegra que puedas acompañarnos en nuestro día.",
     "datetime": {
         "date": "12 de Julio de 2025",
         "time": "19:00",
@@ -12,13 +12,42 @@
     },
     "nav": {
         "home": "Inicio",
-        "details": "Detalles",
-        "location": "Localización",
-        "contact": "Contacto"
+        "program": "Programa",
+        "location": "Localización"
     },
-    "details": {
-        "title": "Detalles",
+    "program": {
+        "title": "Programa",
         "description": "",
+        "timeline": [
+            {
+                "title": "Ceremonia",
+                "image": "/src/assets/location/iglesia1.png",
+                "time": "19:00",
+                "location": "Básilica de San Ildefonso, Jaén",
+                "isVisible": false
+            },
+            {
+                "title": "Copa de espera",
+                "image": "/src/assets/location/cerropuerta_copa.webp",
+                "time": "21:15",
+                "location": "Jardines de Cerropuerta, Jaén",
+                "isVisible": false
+            },
+            {
+                "title": "Cena",
+                "image": "/src/assets/location/cerropuerta_cena.webp",
+                "time": "22:15",
+                "location": "Salón de eventos Cerropuerta, Jaén",
+                "isVisible": false
+            },
+            {
+                "title": "Baile y barra libre",
+                "image": "/src/assets/location/celebracion.webp",
+                "time": "00:30",
+                "location": "Jardines de Cerropuerta, Jaén",
+                "isVisible": false
+            }
+        ],
         "hotel1": {
             "name": "Hotel Condestable",
             "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
@@ -34,8 +63,8 @@
             "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
             "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
         },
-        "giftText": "Vuestra presencia es el mejor de los regalos en un día tan especial. Pero si queréis colaborar en la nueva etapa que comenzamos juntos.",
-        "bankDetails": "Os dejamos nuestro número de cuenta: </br>ES73 1583 0001 1190 8523 0178 </br>Swift: REVOESM2"
+        "giftText": "Lo más importante para nosotros es que estéis ahí celebrando este día tan especial. Pero si os apetece echarnos una mano para empezar nuestra vida juntos, os dejamos nuestros datos por si queréis contribuir. </br></br>¡Mil gracias por ser parte de este momento único!",
+        "bankDetails": "ES73 1583 0001 1190 8523 0178 </br>Swift: REVOESM2"
     },
     "locationSection": {
         "title": "Localización",
@@ -44,23 +73,16 @@
         "church": "Iglesia San Ildefonso",
         "celebration": "Celebración en Cerropuerta"
     },
-    "contact": {
-        "title": "Contacto",
-        "description": "Si necesita ponerse en contacto con nosotros, puede hacerlo a través de WhatsApp.",
-        "description2": "Además, le pedimos que complete la siguiente encuesta para confirmar su asistencia y si necesitará transporte en autobús.",
-        "whatsapp1": "Javier",
-        "tlfn1": "34617518311",
-        "whatsapp2": "Mariló",
-        "tlfn2": "34671843425",
-        "form": {
-            "name": "Nombre y apellidos",
-            "attendance": "¿Asistirá a la boda?",
-            "yes": "Sí",
-            "no": "No",
-            "bus": "¿Necesitará autobús para el trayecto entre la iglesia y el banquete?",
-            "bus_return": "¿Necesitará autobús para la vuelta del banquete?",
-            "send": "Enviar",
-            "thanks": "¡Gracias por su respuesta!"
-        }
+    "attendance": {
+        "name": "Nombre",
+        "surname": "Apellidos",
+        "ask_attendance": "¿Asistirá a la boda?",
+        "yes": "Sí",
+        "no": "No",
+        "bus": "¿Necesitará el servicio de autobus?",
+        "companions": "¿Acompañantes?",
+        "observations": "Observaciones (alergias, intolerancias, etc.)",
+        "send": "Enviar",
+        "thanks": "¡Gracias por su respuesta!"
     }
 }

@@ -8,11 +8,9 @@
             <p class="px-8 border-r" v-html="content.datetime.date"></p>
             <p v-html="content.location.city"></p>
         </div>
-        <p class="mt-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.datetime.text_1"></p>
-    </div>
-    <div class="flex flex-col items-center justify-center p-6 mx-auto mt-12 md:mt-6">
+        <p class="mt-12 mb-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.datetime.text_1"></p>
         <transition name="fade">
-            <button v-if="btnConfirmAssist" @click="showForm = !showForm" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">Confirma tu asistencia</button>
+            <button v-if="btnConfirmAssist && !buttonClicked" @click="showForm = !showForm; buttonClicked = true" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">Confirma tu asistencia</button>
         </transition>
         <transition name="fade">
             <form
@@ -26,39 +24,46 @@
             >
                 <input type="hidden" name="form-name" value="Confirmaciones" />
                 <div class="flex flex-col mb-4">
-                    <label for="Nombre" class="mb-2 text-lg font-bold">{{ content.contact.form.name }}</label>
+                    <label for="Nombre" class="mb-2 text-lg font-bold">{{ content.attendance.name }}</label>
                     <input type="text" id="Nombre" name="Nombre" class="px-4 py-2 border rounded" required />
                 </div>
                 <div class="flex flex-col mb-4">
-                    <label for="Asistencia" class="mb-2 text-lg font-bold">{{ content.contact.form.attendance }}</label>
+                    <label for="Appelidos" class="mb-2 text-lg font-bold">{{ content.attendance.surname }}</label>
+                    <input type="text" id="Appelidos" name="Appelidos" class="px-4 py-2 border rounded" required />
+                </div>
+                <div class="flex flex-col mb-4">
+                    <label for="Asistencia" class="mb-2 text-lg font-bold">{{ content.attendance.ask_attendance }}</label>
                     <div class="flex items-center">
                         <input type="radio" id="Si" name="Asistencia" value="Si" v-model="attendance" class="mr-2" required />
-                        <label for="Si" class="mr-4">{{ content.contact.form.yes }}</label>
+                        <label for="Si" class="mr-4">{{ content.attendance.yes }}</label>
                         <input type="radio" id="No" name="Asistencia" value="No" v-model="attendance" class="mr-2" required />
-                        <label for="No">{{ content.contact.form.no }}</label>
+                        <label for="No">{{ content.attendance.no }}</label>
                     </div>
                 </div>
                 <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
-                    <label for="BusIda" class="mb-2 text-lg font-bold">{{ content.contact.form.bus }}</label>
-                    <select id="BusIda" name="BusIda" class="px-4 py-2 border rounded" required>
-                        <option value="Si">{{ content.contact.form.yes }}</option>
-                        <option value="No">{{ content.contact.form.no }}</option>
-                    </select>
+                    <label for="Bus" class="mb-2 text-lg font-bold">{{ content.attendance.bus }}</label>
+                    <div class="flex items-center">
+                        <input type="radio" id="Si" name="Bus" value="Si" class="mr-2" required />
+                        <label for="Si" class="mr-4">{{ content.attendance.yes }}</label>
+                        <input type="radio" id="No" name="Bus" value="No" class="mr-2" required checked/>
+                        <label for="No">{{ content.attendance.no }}</label>
+                    </div>
                 </div>
                 <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
-                    <label for="BusVuelta" class="mb-2 text-lg font-bold">{{ content.contact.form.bus_return }}</label>
-                    <select id="BusVuelta" name="BusVuelta" class="px-4 py-2 border rounded" required>
-                        <option value="Si">{{ content.contact.form.yes }}</option>
-                        <option value="No">{{ content.contact.form.no }}</option>
-                    </select>
+                    <label for="Acompañantes" class="mb-2 text-lg font-bold">{{ content.attendance.companions }}</label>
+                    <input type="number" name="Acompañantes" id="Acompañantes" class="px-4 py-2 border rounded" value="0"  min="0"/>
+                </div>
+                <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
+                    <label for="Observaciones" class="mb-2 text-lg font-bold">{{ content.attendance.observations }}</label>
+                    <textarea name="Observaciones" id="Observaciones" class="px-3 py-2 border rounded resize-y"></textarea>
                 </div>
                 <div class="flex flex-col mb-4">
-                    <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.contact.form.send }}</button>
+                    <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.attendance.send }}</button>
                 </div>
             </form>
         </transition>
         <transition name="fade">
-            <p v-if="showFormThanks" class="mt-12 text-xl text-center uppercase md:text-2xl font-forum">{{ content.contact.form.thanks }}</p>
+            <p v-if="showFormThanks" class="mt-12 text-xl text-center uppercase md:text-2xl font-forum">{{ content.attendance.thanks }}</p>
         </transition>
     </div>
 </template>
@@ -76,7 +81,8 @@ export default {
             attendance: '',
             btnConfirmAssist: true,
             showForm: false,
-            showFormThanks: false
+            showFormThanks: false,
+            buttonClicked: false
         };
     },
     methods: {
