@@ -28,8 +28,8 @@
                     <input type="text" id="Nombre" name="Nombre" class="px-4 py-2 border rounded" required />
                 </div>
                 <div class="flex flex-col mb-4">
-                    <label for="Appelidos" class="mb-2 text-lg font-bold">{{ content.attendance.surname }}</label>
-                    <input type="text" id="Appelidos" name="Appelidos" class="px-4 py-2 border rounded" required />
+                    <label for="Apellidos" class="mb-2 text-lg font-bold">{{ content.attendance.surname }}</label>
+                    <input type="text" id="Apellidos" name="Apellidos" class="px-4 py-2 border rounded" required />
                 </div>
                 <div class="flex flex-col mb-4">
                     <label for="Asistencia" class="mb-2 text-lg font-bold">{{ content.attendance.ask_attendance }}</label>
