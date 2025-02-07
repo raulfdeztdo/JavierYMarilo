@@ -21,28 +21,28 @@
         "timeline": [
             {
                 "title": "Ceremonia",
-                "image": "/src/assets/location/iglesia1.png",
+                "image": "/location/iglesia1.png",
                 "time": "19:00",
                 "location": "Básilica de San Ildefonso, Jaén",
                 "isVisible": false
             },
             {
                 "title": "Copa de espera",
-                "image": "/src/assets/location/cerropuerta_copa.webp",
+                "image": "/location/cerropuerta_copa.webp",
                 "time": "21:15",
                 "location": "Jardines de Cerropuerta, Jaén",
                 "isVisible": false
             },
             {
                 "title": "Cena",
-                "image": "/src/assets/location/cerropuerta_cena.webp",
+                "image": "/location/cerropuerta_cena.webp",
                 "time": "22:15",
                 "location": "Salón de eventos Cerropuerta, Jaén",
                 "isVisible": false
             },
             {
                 "title": "Baile y barra libre",
-                "image": "/src/assets/location/celebracion.webp",
+                "image": "/location/celebracion.webp",
                 "time": "00:30",
                 "location": "Jardines de Cerropuerta, Jaén",
                 "isVisible": false

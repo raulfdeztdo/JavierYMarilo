@@ -33,17 +33,14 @@
         >
             <input type="hidden" name="form-name" value="Confirmaciones" />
             <input type="text" id="Nombre" name="Nombre" class="px-4 py-2 border rounded" required />
-                <input type="radio" id="Si" name="Asistencia" value="Si" v-model="Asistencia" class="mr-2" required />
-                <input type="radio" id="No" name="Asistencia" value="No" v-model="Asistencia" class="mr-2" required />
-            <select id="BusIda" name="BusIda" class="px-4 py-2 border rounded" required>
-                <option value="Si">{{ content.contact.form.yes }}</option>
-                <option value="No">{{ content.contact.form.no }}</option>
-            </select>
-            <select id="BusVuelta" name="BusVuelta" class="px-4 py-2 border rounded" required>
-                <option value="Si">{{ content.contact.form.yes }}</option>
-                <option value="No">{{ content.contact.form.no }}</option>
-            </select>
-            <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.contact.form.send }}</button>
+            <input type="text" id="Appelidos" name="Appelidos" class="px-4 py-2 border rounded" required />
+            <input type="radio" id="Si" name="Asistencia" value="Si" v-model="attendance" class="mr-2" required />
+            <input type="radio" id="No" name="Asistencia" value="No" v-model="attendance" class="mr-2" required />
+            <input type="radio" id="Si" name="Bus" value="Si" class="mr-2" required />
+            <input type="radio" id="No" name="Bus" value="No" class="mr-2" required checked/>
+            <input type="number" name="Acompañantes" id="Acompañantes" class="px-4 py-2 border rounded" value="0"  min="0"/>
+            <textarea name="Observaciones" id="Observaciones" class="px-3 py-2 border rounded resize-y"></textarea>
+            <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800"></button>
         </form>
     </body>
 </html>
