@@ -1,80 +1,105 @@
 {
     "title": "Mariló & Javier",
-    "description": "Joyfully invite you to celebrate our wedding.",
+    "description": "We are delighted that you can join us on our special day.",
     "datetime": {
-        "date": "12th July 2025",
-        "time": "07:00 PM",
-        "text_1": "At 07:00 PM<br> Ceremony."
+        "date": "July 12, 2025",
+        "time": "7:00 PM",
+        "text_1": "Ceremony at<br> 7:00 PM."
     },
     "location": {
-        "title": "Básilica de San Ildefonso",
+        "title": "Basilica of San Ildefonso",
         "city": "Jaén"
     },
     "nav": {
         "home": "Home",
-        "details": "Details",
-        "location": "Location",
-        "contact": "Contact"
+        "program": "Program",
+        "details": "Important Details"
+    },
+    "attendance": {
+        "name": "Name",
+        "surname": "Surname",
+        "ask_attendance": "Will you attend the wedding?",
+        "yes": "Yes",
+        "no": "No",
+        "bus": "Will you need the bus service?",
+        "companions": "Companions?",
+        "observations": "Observations (allergies, intolerances, etc.)",
+        "send": "Send",
+        "thanks": "Thank you for your response!"
+    },
+    "program": {
+        "title": "Program",
+        "description": "",
+        "timeline": [
+            {
+                "title": "Ceremony",
+                "image": "/location/iglesia1.png",
+                "time": "7:00 PM",
+                "location": "Basilica of San Ildefonso, Jaén",
+                "isVisible": false
+            },
+            {
+                "title": "Welcome Drink",
+                "image": "/location/cerropuerta_copa.webp",
+                "time": "9:30 PM",
+                "location": "Cerropuerta Gardens, Jaén",
+                "isVisible": false
+            },
+            {
+                "title": "Dinner",
+                "image": "/location/cerropuerta_cena.webp",
+                "time": "10:30 PM",
+                "location": "Cerropuerta Event Hall, Jaén",
+                "isVisible": false
+            },
+            {
+                "title": "Dance and Open Bar",
+                "image": "/location/celebracion.webp",
+                "time": "12:30 AM",
+                "location": "Cerropuerta Gardens, Jaén",
+                "isVisible": false
+            }
+        ]
     },
     "details": {
-        "title": "Details",
+        "title": "Important Details",
         "description": "",
-        "hotel1": {
-            "name": "Condestable Hotel",
-            "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
-            "webUrl": "https://www.hotelcondestableiranzo.com/"
+        "bus": {
+            "title": "Transportation",
+            "description": "Guests who wish to do so can use the bus service departing from the Basilica of San Ildefonso to Cerropuerta. There will also be return trips. <br><br> Please remember to confirm if you will use this service in the attendance confirmation form on the home page.",
+            "out": {
+                "title": "Departure",
+                "time": "8:15-8:30 PM, Jaén Bullring"
+            },
+            "return": {
+                "title": "Return",
+                "time": "12:30 AM, Cerropuerta"
+            }
         },
-        "hotel2": {
-            "name": "Xauen Hotel",
-            "mapUrl": "https://maps.app.goo.gl/sUVb5WiCUSAaack57",
-            "webUrl": "https://www.hotelxauenjaen.com/"
-        },
-        "apartment": {
-            "name": "Velalma Tourist Apartments",
-            "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
-            "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
-        },
-        "giftText": "Your presence is the best gift on such a special day. But if you want to collaborate in the new stage we are starting together.",
-        "bankDetails": "We leave you our account number: </br>ES73 1583 0001 1190 8523 0178 </br>Swift: REVOESM2"
-    },
-    "locationSection": {
-        "title": "Location",
-        "description": "",
-        "busInfo": "Here we could put information about the buses that will go from the mass to Cerropuerta and the arrival home.",
-        "church": {
-            "name": "San Ildefonso Church",
-            "mapUrl": "https://maps.app.goo.gl/TBuVtBqf2C64zWh7A",
-            "address": "Pl. San Ildefonso, s/n, 23001 Jaén",
-            "photos": [
-                "/src/assets/location/iglesia1.png"
+        "accomodation": {
+            "title": "Accommodation",
+            "description": "If you need accommodation, here are some options that might interest you:",
+            "items": [
+                {
+                    "name": "Hotel Condestable",
+                    "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
+                    "webUrl": "https://www.hotelcondestableiranzo.com/"
+                },
+                {
+                    "name": "Hotel Xauen",
+                    "mapUrl": "https://maps.app.goo.gl/sUVb5WiCUSAaack57",
+                    "webUrl": "https://www.hotelxauenjaen.com/"
+                },
+                {
+                    "name": "Velalma Tourist Apartments",
+                    "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
+                    "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
+                }
             ]
         },
-        "celebration": {
-            "name": "Cerropuerta",
-            "mapUrl": "https://maps.app.goo.gl/QgyppK6dubPi6ZTK8",
-            "address": "Carretera de la Guardia, km 4,8, Cañada Real La Guardia-Los Villares, 23170 Jaén",
-            "photos": [
-                "/src/assets/location/cerropuerta1.png"
-            ]
-        }
-    },
-    "contact": {
-        "title": "Contact",
-        "description": "If you need to contact us, you can do so via WhatsApp.",
-        "description2": "Additionally, we ask you to complete the following survey to confirm your attendance and if you will need bus transportation.",
-        "whatsapp1": "Javier",
-        "tlfn1": "34617518311",
-        "whatsapp2": "Mariló",
-        "tlfn2": "34671843425",
-        "form": {
-            "name": "Name and surname",
-            "attendance": "Will you attend the wedding?",
-            "yes": "Yes",
-            "no": "No",
-            "bus": "Will you need a bus for the trip between the church and the banquet?",
-            "bus_return": "Will you need a bus for the return trip from the banquet?",
-            "send": "Send",
-            "thanks": "Thank you for your response!"
-        }
+        "giftText": "The most important thing for us is that you are there celebrating this special day with us. But if you would like to help us start our life together, we leave you our details in case you wish to contribute. </br></br>Thank you so much for being part of this unique moment!",
+        "account": "ES73 1583 0001 1190 8523 0178",
+        "swift": "Swift: REVOESM2",
+        "copied": "Copied!"
     }
 }

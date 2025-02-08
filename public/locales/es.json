@@ -7,13 +7,25 @@
         "text_1": "Ceremonía a las<br> 19:00 horas."
     },
     "location": {
-        "title": "Básilica de San Ildefonso",
+        "title": "Basílica de San Ildefonso",
         "city": "Jaén"
     },
     "nav": {
         "home": "Inicio",
         "program": "Programa",
-        "location": "Localización"
+        "details": "Detalles de interés"
+    },
+    "attendance": {
+        "name": "Nombre",
+        "surname": "Apellidos",
+        "ask_attendance": "¿Asistirá a la boda?",
+        "yes": "Sí",
+        "no": "No",
+        "bus": "¿Necesitará el servicio de autobus?",
+        "companions": "¿Acompañantes?",
+        "observations": "Observaciones (alergias, intolerancias, etc.)",
+        "send": "Enviar",
+        "thanks": "¡Gracias por su respuesta!"
     },
     "program": {
         "title": "Programa",
@@ -29,14 +41,14 @@
             {
                 "title": "Copa de espera",
                 "image": "/location/cerropuerta_copa.webp",
-                "time": "21:15",
+                "time": "21:30",
                 "location": "Jardines de Cerropuerta, Jaén",
                 "isVisible": false
             },
             {
                 "title": "Cena",
                 "image": "/location/cerropuerta_cena.webp",
-                "time": "22:15",
+                "time": "22:30",
                 "location": "Salón de eventos Cerropuerta, Jaén",
                 "isVisible": false
             },
@@ -47,42 +59,47 @@
                 "location": "Jardines de Cerropuerta, Jaén",
                 "isVisible": false
             }
-        ],
-        "hotel1": {
-            "name": "Hotel Condestable",
-            "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
-            "webUrl": "https://www.hotelcondestableiranzo.com/"
+        ]
+    },
+    "details": {
+        "title": "Detalles de interés",
+        "description": "",
+        "bus": {
+            "title": "Transporte",
+            "description": "Los invitados que lo deseen, podrán hacer uso del servicio de autobuses que saldrá desde la Básilica de San Ildefonso hasta Cerropuerta. Habrá también turnos de vuelta. <br><br> No olvides confirmar si usarás este servicio en el formulario de confirmación de asistencia de la página de inicio.",
+            "out": {
+                "title": "Salida",
+                "time": "20:15-20:30, Plaza de toros de Jaén"
+            },
+            "return": {
+                "title": "Vuelta",
+                "time": "00:30, Cerropuerta"
+            }
         },
-        "hotel2": {
-            "name": "Hotel Xauen",
-            "mapUrl": "https://maps.app.goo.gl/sUVb5WiCUSAaack57",
-            "webUrl": "https://www.hotelxauenjaen.com/"
-        },
-        "apartment": {
-            "name": "Velalma Apartamentos Turísticos",
-            "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
-            "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
+        "accomodation": {
+            "title": "Alojamiento",
+            "description": "Si necesitas alojamiento, te dejamos algunas opciones que te pueden interesar:",
+            "items": [
+                {
+                    "name": "Hotel Condestable",
+                    "mapUrl": "https://maps.app.goo.gl/4gi74ESveq5BUYMGA",
+                    "webUrl": "https://www.hotelcondestableiranzo.com/"
+                },
+                {
+                    "name": "Hotel Xauen",
+                    "mapUrl": "https://maps.app.goo.gl/sUVb5WiCUSAaack57",
+                    "webUrl": "https://www.hotelxauenjaen.com/"
+                },
+                {
+                    "name": "Velalma Apartamentos Turísticos",
+                    "mapUrl": "https://maps.app.goo.gl/jS8jAea7RnKDZf4Q6",
+                    "webUrl": "https://velalmaapartamentosturisticosjaen.es/"
+                }
+            ]
         },
         "giftText": "Lo más importante para nosotros es que estéis ahí celebrando este día tan especial. Pero si os apetece echarnos una mano para empezar nuestra vida juntos, os dejamos nuestros datos por si queréis contribuir. </br></br>¡Mil gracias por ser parte de este momento único!",
-        "bankDetails": "ES73 1583 0001 1190 8523 0178 </br>Swift: REVOESM2"
-    },
-    "locationSection": {
-        "title": "Localización",
-        "description": "",
-        "busInfo": "Aquí podríamos poner información de los autobuses que irán de la misa a Cerropuerta y la llegada a casa.",
-        "church": "Iglesia San Ildefonso",
-        "celebration": "Celebración en Cerropuerta"
-    },
-    "attendance": {
-        "name": "Nombre",
-        "surname": "Apellidos",
-        "ask_attendance": "¿Asistirá a la boda?",
-        "yes": "Sí",
-        "no": "No",
-        "bus": "¿Necesitará el servicio de autobus?",
-        "companions": "¿Acompañantes?",
-        "observations": "Observaciones (alergias, intolerancias, etc.)",
-        "send": "Enviar",
-        "thanks": "¡Gracias por su respuesta!"
+        "account": "ES73 1583 0001 1190 8523 0178",
+        "swift": "Swift: REVOESM2",
+        "copied": "¡Copiado!"
     }
 }

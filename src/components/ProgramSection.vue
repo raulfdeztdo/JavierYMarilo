@@ -1,7 +1,7 @@
 <template>
     <div class="flex flex-col items-center justify-center p-6 mx-auto mt-40 md:mt-24">
         <h1 class="text-xl font-bold text-center md:text-3xl text-olive font-aniyah" v-html="content.program.title"></h1>
-        <p class="mt-6 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.program.description"></p>
+        <p class="mt-6 text-xl text-center md:text-2xl font-forum" v-html="content.program.description"></p>
 
         <!-- Timeline Section -->
         <div class="relative w-full max-w-4xl mt-12 font-forum">
@@ -61,47 +61,6 @@
                 </div>
             </div>
         </div>
-
-        <!-- Rest of the content -->
-        <div class="grid items-center max-w-lg grid-cols-1 mt-6 text-xl text-center uppercase align-middle md:text-2xl font-forum">
-            <div class="grid grid-cols-3 gap-4">
-                <div>{{ content.program.hotel1.name }}</div>
-                <div class="flex items-center justify-center">
-                    <a :href="content.program.hotel1.mapUrl" target="_blank" class="text-black">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </a>
-                </div>
-                <div class="flex items-center justify-center">
-                    <a :href="content.program.hotel1.webUrl" target="_blank" class="text-black">
-                        <i class="fas fa-link"></i>
-                    </a>
-                </div>
-                <div>{{ content.program.hotel2.name }}</div>
-                <div class="flex items-center justify-center">
-                    <a :href="content.program.hotel2.mapUrl" target="_blank" class="text-black">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </a>
-                </div>
-                <div class="flex items-center justify-center">
-                    <a :href="content.program.hotel2.webUrl" target="_blank" class="text-black">
-                        <i class="fas fa-link"></i>
-                    </a>
-                </div>
-                <div>{{ content.program.apartment.name }}</div>
-                <div class="flex items-center justify-center">
-                    <a :href="content.program.apartment.mapUrl" target="_blank" class="text-black">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </a>
-                </div>
-                <div class="flex items-center justify-center">
-                    <a :href="content.program.apartment.webUrl" target="_blank" class="text-black">
-                        <i class="fas fa-link"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <p class="max-w-2xl mt-6 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.program.giftText"></p>
-        <p class="mt-6 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.program.bankDetails"></p>
     </div>
 </template>
 
@@ -119,7 +78,7 @@ export default {
             isMobile: false, // Indica si el usuario está en un dispositivo móvil
             activeEvent: 0, // Índice del evento activo en móviles
             lastScrollPosition: 0, // Última posición del scroll
-            scrollThreshold: 100 // Umbral de scroll en píxeles
+            scrollThreshold: 100, // Umbral de scroll en píxeles
         };
     },
     mounted() {
@@ -180,7 +139,3 @@ export default {
     }
 };
 </script>
-
-<style scoped>
-/* Additional custom styles if needed */
-</style>

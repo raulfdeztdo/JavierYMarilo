@@ -1,4 +1,3 @@
-<!-- filepath: /Users/raulfdez/Desktop/JavierYMarilo/src/components/HomeSection.vue -->
 <template>
     <div class="flex flex-col items-center justify-center p-6 mx-auto mt-48">
         <h1 class="text-2xl font-bold text-center md:text-5xl text-olive font-aniyah" v-html="content.title"></h1>
@@ -10,14 +9,14 @@
         </div>
         <p class="mt-12 mb-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.datetime.text_1"></p>
         <transition name="fade">
-            <button v-if="btnConfirmAssist && !buttonClicked" @click="showForm = !showForm; buttonClicked = true" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">Confirma tu asistencia</button>
+            <button v-if="btnConfirmAssist && !buttonClicked" @click="showForm = !showForm; buttonClicked = true" class="flex flex-row px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800 font-forum gap-x-2"><MessageSquareText /> Confirma tu asistencia</button>
         </transition>
         <transition name="fade">
             <form
                 v-if="showForm"
                 name="Confirmaciones"
                 method="POST"
-                class="w-full max-w-lg mt-12 uppercase font-forum"
+                class="w-full max-w-lg mt-12 font-forum"
                 @submit="handleSubmit"
                 netlify
                 netlify-honeypot="bot-field"
@@ -58,23 +57,29 @@
                     <textarea name="Observaciones" id="Observaciones" class="px-3 py-2 border rounded resize-y"></textarea>
                 </div>
                 <div class="flex flex-col mb-4">
-                    <button type="submit" class="px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800">{{ content.attendance.send }}</button>
+                    <button type="submit" class="flex flex-row justify-center px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800 font-forum gap-x-2"><Send />{{ content.attendance.send }}</button>
                 </div>
             </form>
         </transition>
         <transition name="fade">
-            <p v-if="showFormThanks" class="mt-12 text-xl text-center uppercase md:text-2xl font-forum">{{ content.attendance.thanks }}</p>
+            <p v-if="showFormThanks" class="mt-12 text-xl text-center md:text-2xl font-forum">{{ content.attendance.thanks }}</p>
         </transition>
     </div>
 </template>
 
 <script>
+import { MessageSquareText, Send } from 'lucide-vue-next';
+
 export default {
     props: {
         content: {
             type: Object,
             required: true
         }
+    },
+    components: {
+        MessageSquareText,
+        Send
     },
     data() {
         return {
