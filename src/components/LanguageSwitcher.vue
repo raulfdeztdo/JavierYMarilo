@@ -5,7 +5,7 @@
             :key="lang"
             :class="[
                 'px-4 py-2 rounded',
-                currentLanguage === lang ? 'bg-olive  text-white' : 'text-white md:text-black'
+                currentLanguage === lang ? 'bg-olive  text-white' : 'text-black'
             ]"
             @click="$emit('change-language', lang)"
         >

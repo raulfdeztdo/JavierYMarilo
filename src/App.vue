@@ -11,7 +11,6 @@
                 <a class="px-3 py-2 cursor-pointer" @click="setActiveSection('details')">{{ content.nav.details }}</a>
             </div>
             <div class="absolute top-0 right-0 flex items-center p-4 space-x-4">
-                <LanguageSwitcher class="hidden md:flex" :currentLanguage="language" @change-language="setLanguage" />
                 <label class="z-20 block hamburger md:hidden">
                     <input type="checkbox" v-model="isMenuOpen">
                     <svg :class="{'stroke-white': isMenuOpen, 'stroke-dark-olive': !isMenuOpen}" viewBox="0 0 32 32" class="w-12 h-12" xmlns="http://www.w3.org/2000/svg">
@@ -20,6 +19,9 @@
                     </svg>
                 </label>
             </div>
+            <div class="absolute top-0 flex items-center p-4 space-x-4 right-20 md:right-0">
+                <LanguageSwitcher :currentLanguage="language" @change-language="setLanguage" />
+            </div>
             <div>
                 <nav class="hidden mt-4 space-x-8 text-black uppercase md:absolute md:top-0 font-forum">
                     <div class="cursor-pointer menu-item" v-for="item in menuItems" :key="item" @click="setActiveSection(item.toLowerCase())">{{ content.nav[item.toLowerCase()] }}</div>
@@ -27,7 +29,6 @@
             </div>
             <div v-if="isMenuOpen" @click.self="toggleMenu" class="absolute top-0 left-0 z-10 flex flex-col items-center justify-center w-full h-full uppercase bg-black bg-opacity-70 backdrop-blur-sm font-forum md:hidden">
                 <div class="cursor-pointer menu-item" v-for="item in menuItems" :key="item" @click="setActiveSection(item.toLowerCase())">{{ content.nav[item.toLowerCase()] }}</div>
-                <LanguageSwitcher class="absolute bottom-0" :currentLanguage="language" @change-language="setLanguage" />
             </div>
             <transition name="fade" mode="out-in">
                 <component :is="activeComponent" :key="activeSection" :content="content" />

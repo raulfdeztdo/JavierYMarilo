@@ -38,7 +38,13 @@
             <input type="radio" id="No" name="Asistencia" value="No" v-model="attendance" class="mr-2" required />
             <input type="radio" id="Si" name="Bus" value="Si" class="mr-2" required />
             <input type="radio" id="No" name="Bus" value="No" class="mr-2" required checked/>
-            <input type="number" name="Acompañantes" id="Acompañantes" class="px-4 py-2 border rounded" value="0"  min="0"/>
+            <input type="number" name="Acompañantes" id="Acompañantes" class="px-4 py-2 border rounded" v-model.number="companionsCount" min="0" max="6" />
+            <input type="text" id="AcompañanteNombre1" name="AcompañanteNombre1" class="px-4 py-2 border rounded" />
+            <input type="text" id="AcompañanteNombre2" name="AcompañanteNombre2" class="px-4 py-2 border rounded" />
+            <input type="text" id="AcompañanteNombre3" name="AcompañanteNombre3" class="px-4 py-2 border rounded" />
+            <input type="text" id="AcompañanteNombre4" name="AcompañanteNombre4" class="px-4 py-2 border rounded" />
+            <input type="text" id="AcompañanteNombre5" name="AcompañanteNombre5" class="px-4 py-2 border rounded" />
+            <input type="text" id="AcompañanteNombre6" name="AcompañanteNombre6" class="px-4 py-2 border rounded" />
             <textarea name="Observaciones" id="Observaciones" class="px-3 py-2 border rounded resize-y"></textarea>
             <button type="submit" class="px-4 py-2 font-bold text-white rounded font-forum bg-olive hover:bg-lime-800"></button>
         </form>

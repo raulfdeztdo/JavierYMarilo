@@ -50,7 +50,14 @@
                 </div>
                 <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
                     <label for="Acompañantes" class="mb-2 text-lg font-bold">{{ content.attendance.companions }}</label>
-                    <input type="number" name="Acompañantes" id="Acompañantes" class="px-4 py-2 border rounded" value="0"  min="0"/>
+                    <input type="number" name="Acompañantes" id="Acompañantes" class="px-4 py-2 border rounded" v-model.number="companionsCount" min="0" max="6" />
+                </div>
+                <div v-if="attendance === 'Si' && companionsCount > 0" class="flex flex-col mb-4">
+                    <label class="mb-2 text-lg font-bold">{{ content.attendance.companion_details }}</label>
+                    <div v-for="index in Math.min(companionsCount, 6)" :key="index" class="flex flex-col mb-2">
+                        <label :for="`AcompañanteNombre${index}`" class="mb-1 text-md">Nombre y apellido del acompañante {{ index }}</label>
+                        <input type="text" :id="`AcompañanteNombre${index}`" :name="`AcompañanteNombre${index}`" class="px-4 py-2 border rounded" required />
+                    </div>
                 </div>
                 <div v-if="attendance === 'Si'" class="flex flex-col mb-4">
                     <label for="Observaciones" class="mb-2 text-lg font-bold">{{ content.attendance.observations }}</label>
@@ -84,15 +91,31 @@ export default {
     data() {
         return {
             attendance: '',
+            companionsCount: 0,
             btnConfirmAssist: true,
             showForm: false,
             showFormThanks: false,
             buttonClicked: false
         };
     },
+    watch: {
+        // Observador para companionsCount
+        companionsCount(newValue) {
+            if (newValue > 6) {
+                this.companionsCount = 6; // Forzar el valor máximo a 6
+                alert("El número máximo de acompañantes permitido es 6.");
+            }
+        }
+    },
     methods: {
         async handleSubmit(event) {
             event.preventDefault();
+
+            // Validación adicional del número de acompañantes
+            if (this.companionsCount > 6) {
+                alert("El número máximo de acompañantes permitido es 6.");
+                return; // Detener el envío del formulario
+            }
 
             const formData = new FormData(event.target);
 

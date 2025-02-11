@@ -1,6 +1,6 @@
 {
     "title": "Mariló & Javier",
-    "description": "We are delighted that you can join us on our special day.",
+    "description": "We are delighted to have you join us on our special day.",
     "datetime": {
         "date": "July 12, 2025",
         "time": "7:00 PM",
@@ -97,9 +97,9 @@
                 }
             ]
         },
-        "giftText": "The most important thing for us is that you are there celebrating this special day with us. But if you would like to help us start our life together, we leave you our details in case you wish to contribute. </br></br>Thank you so much for being part of this unique moment!",
+        "giftText": "The most important thing to us is having you there to celebrate this special day with us. However, if you’d like to help us start our life together, we’ve included our details in case you wish to contribute.",
         "account": "ES73 1583 0001 1190 8523 0178",
-        "swift": "Swift: REVOESM2",
+        "swift": "REVOESM2",
         "copied": "Copied!"
     }
 }

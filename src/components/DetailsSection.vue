@@ -7,13 +7,13 @@
             <p v-html="content.details.bus.description"></p>
             <h3 class="mt-6">{{ content.details.bus.out.title }}</h3>
             <p class="flex flex-row items-center justify-center gap-x-2"><Clock />{{ content.details.bus.out.time }}</p>
-            <h3 class="mt-6">{{ content.details.bus.return.title }}</h3>
-            <p class="flex flex-row items-center justify-center mb-4 gap-x-2"><Clock />{{ content.details.bus.return.time }}</p>
+            <h3 class="hidden mt-6">{{ content.details.bus.return.title }}</h3>
+            <p class="flex flex-row items-center justify-center hidden mb-4 gap-x-2"><Clock />{{ content.details.bus.return.time }}</p>
         </div>
         <h2 class="flex flex-row items-center mt-6 text-xl font-bold text-center lex md:text-2xl font-forum gap-x-2"><BedDouble /> {{ content.details.accomodation.title }}</h2>
         <div class="grid items-center max-w-lg grid-cols-1 mt-6 text-xl text-center align-middle md:text-2xl font-forum">
             <p>{{ content.details.accomodation.description }}</p>
-            <div v-for="(acco, index) in content.details.accomodation.items" :key="index" class="grid grid-cols-8 gap-4 mb-4">
+            <div v-for="(acco, index) in content.details.accomodation.items" :key="index" class="grid grid-cols-8 gap-4 mt-6 mb-4">
                 <div class="col-span-6">{{ acco.name }}</div>
                 <div class="flex items-center justify-center">
                     <a :href="acco.mapUrl" target="_blank" class="text-black">
@@ -30,18 +30,28 @@
         <p class="max-w-2xl mt-6 text-xl text-center md:text-2xl font-forum" v-html="content.details.giftText"></p>
         <p class="flex flex-row items-center justify-center mt-6 text-xl font-bold text-center md:text-2xl font-forum gap-x-2">
             <span v-html="content.details.account"></span>
-            <button @click="copyToClipboard(content.details.account)" class="relative ml-2 text-black">
+            <button @click="copyToClipboard(content.details.account, 'account')" class="relative ml-2 text-black">
                 <Copy class="ml-2 cursor-pointer" />
-                <!-- Tooltip -->
+                <!-- Tooltip para account -->
                 <transition name="fade">
-                    <div v-if="showTooltip" class="absolute px-2 py-1 text-sm text-white transform -translate-x-1/2 bg-black rounded -top-8 left-1/2">
+                    <div v-if="activeTooltip === 'account'" class="absolute px-2 py-1 text-sm text-white transform -translate-x-1/2 bg-black rounded -top-8 left-1/2">
                         {{ content.details.copied }}
                     </div>
                 </transition>
-
             </button>
         </p>
-        <p class="mt-6 text-xl font-bold text-center md:text-2xl font-forum" v-html="content.details.swift"></p>
+        <p class="flex flex-row items-center justify-center mt-6 text-xl font-bold text-center md:text-2xl font-forum gap-x-2">
+            <span>Swift: {{ content.details.swift }}</span>
+            <button @click="copyToClipboard(content.details.swift, 'swift')" class="relative ml-2 text-black">
+                <Copy class="ml-2 cursor-pointer" />
+                <!-- Tooltip para swift -->
+                <transition name="fade">
+                    <div v-if="activeTooltip === 'swift'" class="absolute px-2 py-1 text-sm text-white transform -translate-x-1/2 bg-black rounded -top-8 left-1/2">
+                        {{ content.details.copied }}
+                    </div>
+                </transition>
+            </button>
+        </p>
     </div>
 </template>
 
@@ -65,20 +75,20 @@ export default {
     },
     data() {
         return {
-            showTooltip: false // Estado para controlar la visibilidad del tooltip
+            activeTooltip: null // Estado para controlar el tooltip activo
         };
     },
     methods: {
-        copyToClipboard(text) {
+        copyToClipboard(text, tooltipId) {
             // Eliminar espacios del texto
             const textWithoutSpaces = text.replace(/\s+/g, '');
             // Copiar al portapapeles
             navigator.clipboard.writeText(textWithoutSpaces).then(() => {
-                // Mostrar el tooltip
-                this.showTooltip = true;
+                // Mostrar el tooltip correspondiente
+                this.activeTooltip = tooltipId;
                 // Ocultar el tooltip después de 2 segundos
                 setTimeout(() => {
-                    this.showTooltip = false;
+                    this.activeTooltip = null;
                 }, 2000);
             }).catch(err => {
                 console.error('Error al copiar al portapapeles: ', err);
