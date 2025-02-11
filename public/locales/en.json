@@ -16,6 +16,7 @@
         "details": "Important Details"
     },
     "attendance": {
+        "btn_confirm": "Confirm your assistance",
         "name": "Name",
         "surname": "Surname",
         "ask_attendance": "Will you attend the wedding?",

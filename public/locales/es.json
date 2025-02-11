@@ -16,6 +16,7 @@
         "details": "Detalles de interés"
     },
     "attendance": {
+        "btn_confirm": "Confirma tu asistencia",
         "name": "Nombre",
         "surname": "Apellidos",
         "ask_attendance": "¿Asistirá a la boda?",

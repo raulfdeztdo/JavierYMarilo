@@ -9,7 +9,7 @@
         </div>
         <p class="mt-12 mb-12 text-xl text-center uppercase md:text-2xl font-forum" v-html="content.datetime.text_1"></p>
         <transition name="fade">
-            <button v-if="btnConfirmAssist && !buttonClicked" @click="showForm = !showForm; buttonClicked = true" class="flex flex-row px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800 font-forum gap-x-2"><MessageSquareText /> Confirma tu asistencia</button>
+            <button v-if="btnConfirmAssist && !buttonClicked" @click="showForm = !showForm; buttonClicked = true" class="flex flex-row px-4 py-2 font-bold text-white rounded bg-olive hover:bg-lime-800 font-forum gap-x-2"><MessageSquareText /> {{ content.attendance.btn_confirm }}</button>
         </transition>
         <transition name="fade">
             <form
