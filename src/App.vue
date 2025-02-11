@@ -19,7 +19,7 @@
                     </svg>
                 </label>
             </div>
-            <div class="absolute top-0 flex items-center p-4 space-x-4 right-20 md:right-0">
+            <div class="absolute top-0 flex items-center p-4 space-x-4 right-14 md:right-0">
                 <LanguageSwitcher :currentLanguage="language" @change-language="setLanguage" />
             </div>
             <div>
