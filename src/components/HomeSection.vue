@@ -55,7 +55,7 @@
                 <div v-if="attendance === 'Si' && companionsCount > 0" class="flex flex-col mb-4">
                     <label class="mb-2 text-lg font-bold">{{ content.attendance.companion_details }}</label>
                     <div v-for="index in Math.min(companionsCount, 6)" :key="index" class="flex flex-col mb-2">
-                        <label :for="`AcompañanteNombre${index}`" class="mb-1 text-md">Nombre y apellido del acompañante {{ index }}</label>
+                        <label :for="`AcompañanteNombre${index}`" class="mb-2 text-lg font-bold">{{ content.attendance.companions_namesurname }} {{ index }}</label>
                         <input type="text" :id="`AcompañanteNombre${index}`" :name="`AcompañanteNombre${index}`" class="px-4 py-2 border rounded" required />
                     </div>
                 </div>

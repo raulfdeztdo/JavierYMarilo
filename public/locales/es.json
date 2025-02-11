@@ -23,6 +23,7 @@
         "no": "No",
         "bus": "¿Necesitará el servicio de autobus?",
         "companions": "¿Acompañantes?",
+        "companions_namesurname": "Nombre y apellidos del acompañante",
         "observations": "Observaciones (alergias, intolerancias, etc.)",
         "send": "Enviar",
         "thanks": "¡Gracias por su respuesta!"
