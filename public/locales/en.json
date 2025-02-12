@@ -43,7 +43,7 @@
             {
                 "title": "Welcome Drink",
                 "image": "/location/cerropuerta_copa.webp",
-                "time": "9:30 PM",
+                "time": "9:00 PM",
                 "location": "Cerropuerta Gardens, Jaén",
                 "isVisible": false
             },
@@ -99,7 +99,7 @@
                 }
             ]
         },
-        "giftText": "The most important thing to us is having you there to celebrate this special day with us. However, if you’d like to help us start our life together, we’ve included our details in case you wish to contribute.",
+        "giftText": "Your presence on this special day is the most meaningful gift to us.</br></br>However, if you’d like to help us start our life together, we’ve included our details in case you wish to contribute.",
         "account": "ES73 1583 0001 1190 8523 0178",
         "swift": "REVOESM2",
         "copied": "Copied!"

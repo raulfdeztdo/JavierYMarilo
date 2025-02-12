@@ -43,7 +43,7 @@
             {
                 "title": "Copa de espera",
                 "image": "/location/cerropuerta_copa.webp",
-                "time": "21:30",
+                "time": "21:00",
                 "location": "Jardines de Cerropuerta, Jaén",
                 "isVisible": false
             },
@@ -99,7 +99,7 @@
                 }
             ]
         },
-        "giftText": "Lo más importante para nosotros es que estéis ahí celebrando este día tan especial. Pero si os apetece echarnos una mano para empezar nuestra vida juntos, os dejamos nuestros datos por si queréis contribuir. </br></br>¡Mil gracias por ser parte de este momento único!",
+        "giftText": "Lo mas importante para nosotros es vuestra presencia en este dia tan especial.</br></br>Pero si quereis colaborar en esta nueva etapa que comenzamos juntos, os dejamos la siguiente información.",
         "account": "ES73 1583 0001 1190 8523 0178",
         "swift": "REVOESM2",
         "copied": "¡Copiado!"
