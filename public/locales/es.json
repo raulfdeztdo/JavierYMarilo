@@ -27,7 +27,8 @@
         "companions_namesurname": "Nombre y apellidos del acompañante",
         "observations": "Observaciones (alergias, intolerancias, etc.)",
         "send": "Enviar",
-        "thanks": "¡Gracias por su respuesta!"
+        "thanks": "¡Gracias por su respuesta!",
+        "bus_form": "* Si vienes desde Linares y necesitas el servicio de autobus hemos habilitado un formulario adicional en el que se puede confirmar la necesidad de este. <br><br> <a class=\"inline-link\" href=\"https://forms.gle/s3gUTRwaeqhoA7bQ6\" target=\"_blank\">Formulario de autobus Linares-Jaén</a>"
     },
     "program": {
         "title": "Programa",
@@ -68,7 +69,7 @@
         "description": "",
         "bus": {
             "title": "Transporte",
-            "description": "Los invitados que lo deseen, podrán hacer uso del servicio de autobuses que saldrá desde la Básilica de San Ildefonso hasta Cerropuerta. Habrá también turnos de vuelta. <br><br> No olvides confirmar si usarás este servicio en el formulario de confirmación de asistencia de la página de inicio.",
+            "description": "Los invitados que lo deseen, podrán hacer uso del servicio de autobuses que saldrá desde la Básilica de San Ildefonso hasta Cerropuerta. Habrá también turnos de vuelta. <br><br> No olvides confirmar si usarás este servicio en el formulario de confirmación de asistencia de la página de inicio. <br><br> Para los asistentes desde Linares se habilitará un servicio de autobuses ida y vuelta desde Linares, para confirmar que vas a necesitar este servicio se ha publicado un formulario adicional en el que se puedo confirmar la necesidad de este. <br><br> <a class=\"inline-link\" href=\"https://forms.gle/s3gUTRwaeqhoA7bQ6\" target=\"_blank\">Formulario de autobus Linares-Jaén</a>",
             "out": {
                 "title": "Salida",
                 "time": "20:15-20:30, Plaza de toros de Jaén"

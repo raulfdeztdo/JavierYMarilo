@@ -133,3 +133,7 @@ body {
     stroke-dasharray: 20 300;
     stroke-dashoffset: -32.42;
 }
+
+.inline-link {
+    @apply italic underline hover:font-bold;
+}

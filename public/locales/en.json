@@ -27,7 +27,8 @@
         "companions_namesurname": "Companion's name and surname",
         "observations": "Observations (allergies, intolerances, etc.)",
         "send": "Send",
-        "thanks": "Thank you for your response!"
+        "thanks": "Thank you for your response!",
+        "bus_form": "* If you come from Linares and need the bus service we have enabled an additional form in which this can be confirmed. <br><br> <a class=\"inline-link\" href=\"https://forms.gle/s3gUTRwaeqhoA7bQ6\" target=\"_blank\">Bus form Linares-Jaén</a>"
     },
     "program": {
         "title": "Program",
@@ -68,7 +69,7 @@
         "description": "",
         "bus": {
             "title": "Transportation",
-            "description": "Guests who wish to do so can use the bus service departing from the Basilica of San Ildefonso to Cerropuerta. There will also be return trips. <br><br> Please remember to confirm if you will use this service in the attendance confirmation form on the home page.",
+            "description": "Guests who wish to do so can use the bus service departing from the Basilica of San Ildefonso to Cerropuerta. There will also be return trips. <br><br> Please remember to confirm if you will use this service in the attendance confirmation form on the home page. <br><br> For attendees from Linares, a round-trip bus service will be enabled from Linares, to confirm that you will need this service, an additional form has been published in which I can confirm the need for this.<br><br> <a class=\"inline-link\" href=\"https://forms.gle/s3gUTRwaeqhoA7bQ6\" target=\"_blank\">Bus form Linares-Jaén</a>",
             "out": {
                 "title": "Departure",
                 "time": "8:15-8:30 PM, Jaén Bullring"
