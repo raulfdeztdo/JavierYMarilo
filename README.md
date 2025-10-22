@@ -1,5 +1,3 @@
-# 💒 Mariló & Javier - Página Web de Boda
-
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.3.4-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)](https://vuejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-5.4.11-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.17-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -8,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=for-the-badge)](https://github.com/raulfdez/JavierYMarilo/graphs/commit-activity)
 [![Website](https://img.shields.io/website-up-down-green-red/http/mariloyjavier.netlify.app.svg?style=for-the-badge)](https://mariloyjavier.netlify.app/)
+
+# 💒 Mariló & Javier - Página Web de Boda
 
 Una elegante página web de invitación de boda desarrollada con Vue.js 3, diseñada para compartir los detalles del gran día y gestionar las confirmaciones de asistencia de los invitados.
 
